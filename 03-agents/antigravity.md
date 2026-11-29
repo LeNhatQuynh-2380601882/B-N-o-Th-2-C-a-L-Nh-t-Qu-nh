@@ -33,7 +33,7 @@
 |---|---|---|
 | 2026-11-25 | `ten-app` | Chuẩn hóa `CONTRIBUTING.md`, `.gitignore`, bảng 5 thành viên `README.md`, khởi tạo Git & push 2 commit đầu, lập bảng phân công Giữa kỳ & Cuối kỳ |
 | 2026-11-29 | `tam-thai-tu-sport` | Quét ổ D, tách & push 2 repo Private (`du-an-100-ti`, `Thuc-Hanh-Lap-Trinh-Web`), dọn token remote URL, trích xuất đầy đủ hồ sơ kiến trúc & bài học |
-| 2026-11-29 | `nao-thu-2` | Hoàn thiện Não Thứ 2: làm phẳng cấu trúc repo, điền `00-core/`, `01-tools/`, nhập 4 dự án vào `02-projects/`, bổ sung protocol handoff & script kiểm tra |
+| 2026-11-29 | `nao-thu-2` | Hoàn thiện Não Thứ 2 (4 dự án, `00-core/`, `01-tools/`, `03-agents/`, scripts) và thêm chế độ tự động onboard khi được gọi từ dự án khác (`AGENTS.md` Mục 0, `.cursor/rules`, `export-context.ps1`) |
 
 ## Thay đổi phiên bản / khả năng
 
