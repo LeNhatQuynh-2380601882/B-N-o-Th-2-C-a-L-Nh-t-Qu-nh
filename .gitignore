@@ -1,0 +1,12 @@
+# Bí mật: không bao giờ commit
+.env
+.env.*
+*.key
+*.pem
+secrets/
+credentials*
+
+# Hệ thống
+.DS_Store
+Thumbs.db
+node_modules/
