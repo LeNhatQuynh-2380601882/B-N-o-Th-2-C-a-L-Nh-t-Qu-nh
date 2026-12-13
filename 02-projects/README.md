@@ -14,7 +14,7 @@ Mỗi dự án = **1 thư mục riêng** trong `02-projects/`, tên dạng `keba
 |---|---|---|---|---|
 | [tam-thai-tu-sport](tam-thai-tu-sport/overview.md) | 🟢 | 2026-06-09 | ASP.NET Core 10.0 MVC, EF Core, SQL Server, SignalR, MoMo | `antigravity` |
 | [ten-app](ten-app/overview.md) | 🟢 | 2026-11-25 | Flutter, Dart `^3.14.0`, Git/GitHub nhóm 5 người | `antigravity` |
-| [crm-bao-hiem-nhan-tho-is017](crm-bao-hiem-nhan-tho-is017/overview.md) | 🟢 | Chưa rõ | StarUML, PlantUML, IDIC, SQL 3NF | `gemini` |
+| [crm-bao-hiem-nhan-tho-is017](crm-bao-hiem-nhan-tho-is017/overview.md) | 🟢 | Chưa rõ | StarUML, PlantUML, IDIC, SQL 3NF, React, Express, SQLite | `gemini`, `antigravity` |
 | [paper-layered-art-asmr](paper-layered-art-asmr/overview.md) | 🟢 | 2026-11 | Video AI 9:16, ASMR, Concept & Storyboard | `chatgpt` |
 
 > Trạng thái: 🟢 đang làm · 🟡 tạm dừng · ✅ hoàn thành · ⚫ bỏ
