@@ -13,3 +13,8 @@
 ### Xung đột merge Git & phân tách repo trên ổ D
 - **Ngày / AI:** [2026-11-29 | antigravity]
 - **Cách phòng tránh:** Mỗi dự án một repo Private độc lập với `.gitignore` ngay từ đầu; nếu từng dùng token trong remote URL thì phải xóa ngay sau khi push.
+
+### Lỗi `schannel: SEC_E_UNTRUSTED_ROOT` khi `git fetch`/`push` trên Windows
+- **Ngày / AI:** [2026-12-17 | antigravity]
+- **Triệu chứng:** Chạy `git fetch` hoặc `git push` tới GitHub báo lỗi `schannel: SEC_E_UNTRUSTED_ROOT (0x80090325)` do `D:/Git/etc/gitconfig` cấu hình `http.sslbackend=schannel`.
+- **Cách sửa / phòng tránh:** Dùng `git -c http.sslBackend=openssl <lệnh>` khi thao tác với remote GitHub trên máy này.
