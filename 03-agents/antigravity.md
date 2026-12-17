@@ -35,6 +35,7 @@
 | 2026-11-29 | `tam-thai-tu-sport` | Quét ổ D, tách & push 2 repo Private (`du-an-100-ti`, `Thuc-Hanh-Lap-Trinh-Web`), dọn token remote URL, trích xuất đầy đủ hồ sơ kiến trúc & bài học |
 | 2026-11-29 | `nao-thu-2` | Hoàn thiện Não Thứ 2 (4 dự án, `00-core/`, `01-tools/`, `03-agents/`, scripts) và thêm chế độ tự động onboard khi được gọi từ dự án khác (`AGENTS.md` Mục 0, `.cursor/rules`, `export-context.ps1`) |
 | 2026-12-13 | `crm-bao-hiem-nhan-tho-is017` | Xây dựng full-stack web CRM & BI (React + Express + SQLite 11 bảng 3NF, UI-01→UI-10, Luồng 2 ACID, pass 11/11 AC test), đẩy lên GitHub và đồng bộ Não Thứ 2 |
+| 2026-12-17 | `handspeak-mobile-app` | Xây dựng pipeline 21 điểm khung xương MediaPipe (Kotlin Native + `hand_landmarker.task`) & chấm điểm khuôn cố định từ KVSL, mở rộng 25 ký hiệu/15 câu quiz, hoàn thiện 6 màn hình, Provider, Dark Mode, Việt/Anh, Responsive tablet (18/18 test pass) và đồng bộ Não Thứ 2 |
 
 ## Thay đổi phiên bản / khả năng
 

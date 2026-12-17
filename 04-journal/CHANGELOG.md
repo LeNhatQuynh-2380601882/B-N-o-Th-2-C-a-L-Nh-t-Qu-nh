@@ -3,6 +3,8 @@
 > Mới nhất ở trên cùng. Chỉ thêm, không sửa dòng cũ.
 > Định dạng: `- [YYYY-MM-DD | tên-AI hoặc quynh] loại: nội dung`
 
+- [2026-12-17 | antigravity] cập nhật: thêm hồ sơ dự án `handspeak-mobile-app` (Flutter + MediaPipe 21 điểm khung xương + SQLite 8 bảng + 6 màn hình + Provider/Dark Mode/Việt-Anh/Responsive tablet, 18/18 test pass) và tạo đề xuất bổ sung stack mobile vào `05-inbox/`
+
 - [2026-12-13 | antigravity] cập nhật: đồng bộ dự án `crm-bao-hiem-nhan-tho-is017` sau khi hoàn thành web full-stack (React + Express + SQLite 11 bảng 3NF, 11/11 test AC) và đẩy lên GitHub; tạo đề xuất bổ sung stack mới vào `05-inbox/`
 
 - [2026-11-29 | antigravity] cải tiến: thêm chế độ tự động onboard khi được gọi từ dự án khác (Mục 0 trong `AGENTS.md` & `README.md`), thêm `.cursor/rules/second-brain.mdc`, `scripts/export-context.ps1` cho Web AI, và rút gọn câu lệnh mở đầu xuống 2 dòng trong `protocols/new-project-prompt.md`
