@@ -3,7 +3,11 @@
 > Mới nhất ở trên cùng. Chỉ thêm, không sửa dòng cũ.
 > Định dạng: `- [YYYY-MM-DD | tên-AI hoặc quynh] loại: nội dung`
 
+- [2026-12-18 | antigravity] cập nhật: thêm hồ sơ dự án mới `tro-ly-ai-it-got-talent` (Trợ lý AI Phân quyền theo Phòng ban — HUTECH IT Got Talent 2026, ASP.NET Core Web API + PostgreSQL + Docker + Gemini + CLI InitTool), cập nhật `02-projects/README.md`, `03-agents/antigravity.md` và tạo đề xuất stack mới vào `05-inbox/`
+
 - [2026-12-17 | antigravity] cập nhật: đồng bộ lại hồ sơ dự án `tam-thai-tu-sport` (bổ sung cấu trúc thư mục, đối soát trạng thái branch `main` vs `origin/main` và working tree) và ghi nhận đề xuất workaround `http.sslBackend=openssl` vào `05-inbox/`
+
+- [2026-12-17 | antigravity] cập nhật: thêm hồ sơ dự án `giua-ky-ai-tools` (Flutter + `dart_openai ^8.0.0` + `flutter_dotenv` + Groq API + 6/6 test pass + build Vivo V2111 + slide Canva 13–17), cập nhật `02-projects/README.md`, `03-agents/antigravity.md` và tạo đề xuất vào `05-inbox/`
 
 - [2026-12-17 | antigravity] cập nhật: thêm hồ sơ dự án `handspeak-mobile-app` (Flutter + MediaPipe 21 điểm khung xương + SQLite 8 bảng + 6 màn hình + Provider/Dark Mode/Việt-Anh/Responsive tablet, 18/18 test pass) và tạo đề xuất bổ sung stack mobile vào `05-inbox/`
 
